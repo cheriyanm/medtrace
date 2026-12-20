@@ -9,3 +9,7 @@ def test_impossible_quantities_are_rejected():
     assert not is_valid_quantity(0)
     assert not is_valid_quantity(-5)
     assert not is_valid_quantity(9999)
+
+
+def test_deliberately_wrong():
+    assert is_valid_quantity(9999)
